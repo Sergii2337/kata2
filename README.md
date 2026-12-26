@@ -159,3 +159,13 @@ Cada repetición mantiene la misma estructura: cargador, entidad, transformació
 - Repetición 1 (05/12/2026): lectura desde un fichero TSV y desde una URL con un CSV, y escritura en consola y en fichero. Me costó entender la diferencia entre InputStream, Reader y Writer, y por qué el writer no debe cerrar el stream que recibe.
 - Repetición 2 (07/12/2026): como variación, se lee desde un recurso del proyecto y se escribe el resumen en memoria con ByteArrayOutputStream. También cambié la forma de leer: en lugar de leer todos los bytes y convertirlos a texto, uso un Reader con readAllLines(). Además, los loaders reciben ahora el separador, así que cualquiera de ellos puede leer tanto el TSV como el CSV.
 - Repetición 3 (19/12/2026): como variación, se leen los datos desde memoria con ByteArrayInputStream, y las pruebas de errores (fila mal formada y datos sin filas) se hacen con textos escritos en el propio código, sin ficheros. Además, saqué la conversión de líneas a una clase común, GameParser, para no repetirla en cada loader. Rehíce los loaders, GameParser y Main. Game, GameLoader y GameStatistics se mantienen de la repetición anterior, y SummaryWriter también, aunque con nombres más claros (por ejemplo, el método showSummary() pasa a llamarse write()).
+
+## Uso de IA
+
+He usado Claude como apoyo en las tres repeticiones. Me ha explicado conceptos que no tenía claros.
+
+También me dio partes ya hechas:
+
+- Los ficheros de datos games.tsv, games.csv, games_reordered.tsv y malformed.tsv.
+- El Main de las tres repeticiones, con las pruebas.
+- La redacción de este README.
